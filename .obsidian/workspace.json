@@ -58,9 +58,21 @@
               "icon": "lucide-book-up",
               "title": "Release Notes 1.13.7"
             }
+          },
+          {
+            "id": "426cb8c5c31190ea",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -206,7 +218,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "5f7d3213ad544b28",
+  "active": "426cb8c5c31190ea",
   "lastOpenFiles": [
     "CCG/Product Line.md",
     "CCG/Core Rules.md",
